@@ -460,6 +460,12 @@
           "at": "2026-11-16T05:04:06.199Z",
           "body": "To-do:\n- Feasibility test of cuVSLAM\n- Begin Odometry fusion (encoders + IMU)\n- Plan nested autonomy approach, filters & controllers",
           "author": "m1"
+        },
+        {
+          "id": "kmx3o6r2zrurt",
+          "at": "2026-11-30T19:37:31.547Z",
+          "body": "Completed filter comparison simulation. See results here -> https://docs.google.com/presentation/d/1qLPkZ5lsZLYyZzRAxgQak2gRgyEmix-9syXsO52couw/edit?slide=id.h51d5bf11c0cdf658_0_5#slide=id.h51d5bf11c0cdf658_0_5",
+          "author": "m1"
         }
       ],
       "history": [
@@ -522,10 +528,15 @@
           "at": "2026-11-30T19:36:39.377Z",
           "by": "m1",
           "text": "Changed status from To do to Done"
+        },
+        {
+          "at": "2026-11-30T19:37:31.547Z",
+          "by": "m1",
+          "text": "Commented"
         }
       ],
       "created": "2026-09-25T12:00:00.000Z",
-      "updated": "2026-11-30T19:36:39.377Z",
+      "updated": "2026-11-30T19:37:31.547Z",
       "id": "G23-17",
       "title": "Define software architecture"
     },
