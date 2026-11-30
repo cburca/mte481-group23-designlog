@@ -2329,6 +2329,13 @@
           "hours": 2,
           "note": "Design Review",
           "member": "m2"
+        },
+        {
+          "id": "wmx3xa63z95cl",
+          "date": "2026-11-30",
+          "hours": 2,
+          "note": "Design Review",
+          "member": "m4"
         }
       ],
       "comments": [],
@@ -2432,10 +2439,15 @@
           "at": "2026-11-30T23:52:04.981Z",
           "by": "m2",
           "text": "Logged 2h"
+        },
+        {
+          "at": "2026-11-30T23:52:07.535Z",
+          "by": "m4",
+          "text": "Logged 2h"
         }
       ],
       "created": "2026-10-19T00:29:18.599Z",
-      "updated": "2026-11-30T23:52:04.981Z"
+      "updated": "2026-11-30T23:52:07.535Z"
     },
     {
       "id": "G23-41",
