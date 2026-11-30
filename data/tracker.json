@@ -474,6 +474,13 @@
           "hours": 3.5,
           "note": "Created functional block diagram & state machine diagram.",
           "member": "m1"
+        },
+        {
+          "id": "wmx3obg0wd48a",
+          "date": "2026-11-29",
+          "hours": 1.5,
+          "note": "Explored updating the gazebo sim robot description.",
+          "member": "m1"
         }
       ],
       "comments": [
@@ -570,10 +577,15 @@
           "at": "2026-11-30T19:39:26.704Z",
           "by": "m1",
           "text": "Logged 3.5h"
+        },
+        {
+          "at": "2026-11-30T19:41:10.496Z",
+          "by": "m1",
+          "text": "Logged 1.5h"
         }
       ],
       "created": "2026-09-25T12:00:00.000Z",
-      "updated": "2026-11-30T19:39:26.704Z",
+      "updated": "2026-11-30T19:41:10.496Z",
       "id": "G23-17",
       "title": "Define software architecture"
     },
