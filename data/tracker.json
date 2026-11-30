@@ -467,6 +467,13 @@
           "hours": 7,
           "note": "Conducted sensor fusion & filter comparison simulation",
           "member": "m1"
+        },
+        {
+          "id": "wmx3o97xsd79j",
+          "date": "2026-11-29",
+          "hours": 3.5,
+          "note": "Created functional block diagram & state machine diagram.",
+          "member": "m1"
         }
       ],
       "comments": [
@@ -558,10 +565,15 @@
           "at": "2026-11-30T19:38:38.940Z",
           "by": "m1",
           "text": "Logged 7h"
+        },
+        {
+          "at": "2026-11-30T19:39:26.704Z",
+          "by": "m1",
+          "text": "Logged 3.5h"
         }
       ],
       "created": "2026-09-25T12:00:00.000Z",
-      "updated": "2026-11-30T19:38:38.940Z",
+      "updated": "2026-11-30T19:39:26.704Z",
       "id": "G23-17",
       "title": "Define software architecture"
     },
