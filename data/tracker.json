@@ -460,6 +460,13 @@
           "hours": 3.5,
           "note": "Initial ros2 stack diagram & architecture planning",
           "member": "m1"
+        },
+        {
+          "id": "wmx3o87308vq3",
+          "date": "2026-11-28",
+          "hours": 7,
+          "note": "Conducted sensor fusion & filter comparison simulation",
+          "member": "m1"
         }
       ],
       "comments": [
@@ -546,10 +553,15 @@
           "at": "2026-11-30T19:38:09.410Z",
           "by": "m1",
           "text": "Logged 3.5h"
+        },
+        {
+          "at": "2026-11-30T19:38:38.940Z",
+          "by": "m1",
+          "text": "Logged 7h"
         }
       ],
       "created": "2026-09-25T12:00:00.000Z",
-      "updated": "2026-11-30T19:38:09.410Z",
+      "updated": "2026-11-30T19:38:38.940Z",
       "id": "G23-17",
       "title": "Define software architecture"
     },
