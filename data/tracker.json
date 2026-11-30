@@ -4760,6 +4760,13 @@
           "hours": 2,
           "note": "Meeting Minutes",
           "member": "m2"
+        },
+        {
+          "id": "wmx3x98t03mid",
+          "date": "2026-11-30",
+          "hours": 2,
+          "note": "Meeting Minutes",
+          "member": "m4"
         }
       ],
       "comments": [],
@@ -4778,10 +4785,15 @@
           "at": "2026-11-30T23:51:17.893Z",
           "by": "m2",
           "text": "Logged 2h"
+        },
+        {
+          "at": "2026-11-30T23:51:24.372Z",
+          "by": "m4",
+          "text": "Logged 2h"
         }
       ],
       "created": "2026-11-30T19:43:44.976Z",
-      "updated": "2026-11-30T23:51:17.893Z"
+      "updated": "2026-11-30T23:51:24.372Z"
     }
   ]
 }
