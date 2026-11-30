@@ -2224,6 +2224,13 @@
           "hours": 4,
           "note": "Modelled purchased broadcast spreader",
           "member": "m2"
+        },
+        {
+          "id": "wmx34mgubn166",
+          "date": "2026-11-27",
+          "hours": 4,
+          "note": "CAD & Part Selection",
+          "member": "m2"
         }
       ],
       "comments": [],
@@ -2292,10 +2299,15 @@
           "at": "2026-11-30T10:29:14.058Z",
           "by": "m2",
           "text": "Changed estimate from 10h to 20h"
+        },
+        {
+          "at": "2026-11-30T10:29:52.451Z",
+          "by": "m2",
+          "text": "Logged 4h"
         }
       ],
       "created": "2026-10-19T00:29:18.599Z",
-      "updated": "2026-11-30T10:29:14.058Z"
+      "updated": "2026-11-30T10:29:52.451Z"
     },
     {
       "id": "G23-41",
