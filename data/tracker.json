@@ -4,7 +4,7 @@
     "key": "G23",
     "name": "MTE 481 · Group 23"
   },
-  "nextId": 72,
+  "nextId": 73,
   "members": [
     {
       "id": "m1",
@@ -4735,6 +4735,35 @@
       ],
       "created": "2026-11-30T14:09:55.721Z",
       "updated": "2026-11-30T14:10:15.593Z"
+    },
+    {
+      "id": "G23-72",
+      "type": "task",
+      "title": "11/30/26 - Weekly Meeting",
+      "description": "- Practice runs of submitted FDP slides\n- Mech design review\n- Discussion of electrical internals & chassis mounting",
+      "parent": "G23-18",
+      "discipline": null,
+      "status": "todo",
+      "priority": "medium",
+      "reporter": "m1",
+      "owner": "m1",
+      "approver": null,
+      "accepted": null,
+      "start": "2026-11-30",
+      "due": "2026-11-30",
+      "estimate": 2,
+      "checklist": [],
+      "worklog": [],
+      "comments": [],
+      "history": [
+        {
+          "at": "2026-11-30T19:43:44.976Z",
+          "by": "m1",
+          "text": "Created ticket"
+        }
+      ],
+      "created": "2026-11-30T19:43:44.976Z",
+      "updated": "2026-11-30T19:43:44.976Z"
     }
   ]
 }
