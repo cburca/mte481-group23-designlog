@@ -4730,7 +4730,7 @@
       "description": "Create Presentation",
       "parent": null,
       "discipline": "project",
-      "status": "todo",
+      "status": "done",
       "priority": "medium",
       "reporter": "m2",
       "owner": null,
@@ -4760,10 +4760,15 @@
           "at": "2026-11-30T14:10:15.593Z",
           "by": "m2",
           "text": "Logged 1h"
+        },
+        {
+          "at": "2026-11-30T23:53:09.999Z",
+          "by": "m2",
+          "text": "Changed status from To do to Done"
         }
       ],
       "created": "2026-11-30T14:09:55.721Z",
-      "updated": "2026-11-30T14:10:15.593Z"
+      "updated": "2026-11-30T23:53:09.999Z"
     },
     {
       "id": "G23-72",
