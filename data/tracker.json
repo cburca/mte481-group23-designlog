@@ -2322,6 +2322,13 @@
           "hours": 8,
           "note": "CAD & Part Selection",
           "member": "m2"
+        },
+        {
+          "id": "wmx3xa4511szt",
+          "date": "2026-11-30",
+          "hours": 2,
+          "note": "Design Review",
+          "member": "m2"
         }
       ],
       "comments": [],
@@ -2420,10 +2427,15 @@
           "at": "2026-11-30T14:08:47.675Z",
           "by": "m2",
           "text": "Logged 8h"
+        },
+        {
+          "at": "2026-11-30T23:52:04.981Z",
+          "by": "m2",
+          "text": "Logged 2h"
         }
       ],
       "created": "2026-10-19T00:29:18.599Z",
-      "updated": "2026-11-30T14:08:47.675Z"
+      "updated": "2026-11-30T23:52:04.981Z"
     },
     {
       "id": "G23-41",
