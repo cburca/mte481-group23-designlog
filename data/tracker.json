@@ -2329,13 +2329,6 @@
           "hours": 2,
           "note": "Design Review",
           "member": "m2"
-        },
-        {
-          "id": "wmx3xa63z95cl",
-          "date": "2026-11-30",
-          "hours": 2,
-          "note": "Design Review",
-          "member": "m4"
         }
       ],
       "comments": [],
@@ -2449,10 +2442,15 @@
           "at": "2026-11-30T23:52:12.477Z",
           "by": "m4",
           "text": "Changed estimate from 20h to 40h"
+        },
+        {
+          "at": "2026-12-01T01:26:35.587Z",
+          "by": "m4",
+          "text": "Deleted a 2h time entry"
         }
       ],
       "created": "2026-10-19T00:29:18.599Z",
-      "updated": "2026-11-30T23:52:12.477Z"
+      "updated": "2026-12-01T01:26:35.587Z"
     },
     {
       "id": "G23-41",
