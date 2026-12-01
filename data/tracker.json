@@ -2324,13 +2324,6 @@
           "member": "m2"
         },
         {
-          "id": "wmx3xa4511szt",
-          "date": "2026-11-30",
-          "hours": 2,
-          "note": "Design Review",
-          "member": "m2"
-        },
-        {
           "id": "wmx40nru7btvs",
           "date": "2026-11-30",
           "hours": 3,
@@ -2459,10 +2452,15 @@
           "at": "2026-12-01T01:26:41.071Z",
           "by": "m4",
           "text": "Logged 3h"
+        },
+        {
+          "at": "2026-12-01T01:26:51.650Z",
+          "by": "m2",
+          "text": "Deleted a 2h time entry"
         }
       ],
       "created": "2026-10-19T00:29:18.599Z",
-      "updated": "2026-12-01T01:26:41.071Z"
+      "updated": "2026-12-01T01:26:51.650Z"
     },
     {
       "id": "G23-41",
