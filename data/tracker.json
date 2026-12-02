@@ -2336,6 +2336,13 @@
           "hours": 3,
           "note": "Design Review",
           "member": "m2"
+        },
+        {
+          "id": "wmx5my9pekzb6",
+          "date": "2026-12-01",
+          "hours": 4,
+          "note": "CAD & Part Selection",
+          "member": "m2"
         }
       ],
       "comments": [],
@@ -2469,10 +2476,15 @@
           "at": "2026-12-01T01:26:56.602Z",
           "by": "m2",
           "text": "Logged 3h"
+        },
+        {
+          "at": "2026-12-02T04:38:28.514Z",
+          "by": "m2",
+          "text": "Logged 4h"
         }
       ],
       "created": "2026-10-19T00:29:18.599Z",
-      "updated": "2026-12-01T01:26:56.602Z"
+      "updated": "2026-12-02T04:38:28.514Z"
     },
     {
       "id": "G23-41",
