@@ -2343,13 +2343,6 @@
           "hours": 4,
           "note": "CAD & Part Selection",
           "member": "m2"
-        },
-        {
-          "id": "wmx85teqvdsbe",
-          "date": "2026-12-03",
-          "hours": 4,
-          "note": "CAD & Part Selection",
-          "member": "m2"
         }
       ],
       "comments": [],
@@ -2498,10 +2491,15 @@
           "at": "2026-12-03T23:02:06.823Z",
           "by": "m2",
           "text": "Logged 4h"
+        },
+        {
+          "at": "2026-12-03T23:02:11.448Z",
+          "by": "m2",
+          "text": "Deleted a 4h time entry"
         }
       ],
       "created": "2026-10-19T00:29:18.599Z",
-      "updated": "2026-12-03T23:02:06.823Z"
+      "updated": "2026-12-03T23:02:11.448Z"
     },
     {
       "id": "G23-41",
