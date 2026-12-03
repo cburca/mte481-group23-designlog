@@ -4302,6 +4302,13 @@
           "hours": 0.5,
           "note": "base panels",
           "member": "m4"
+        },
+        {
+          "id": "wmx77mkweqdwy",
+          "date": "2026-12-02",
+          "hours": 2,
+          "note": "hatch and front panneling",
+          "member": "m4"
         }
       ],
       "comments": [],
@@ -4390,10 +4397,15 @@
           "at": "2026-11-24T01:31:32.641Z",
           "by": "m4",
           "text": "Changed estimate from none to 10h"
+        },
+        {
+          "at": "2026-12-03T07:05:01.262Z",
+          "by": "m4",
+          "text": "Logged 2h"
         }
       ],
       "created": "2026-11-08T02:26:20.281Z",
-      "updated": "2026-11-24T01:31:32.641Z"
+      "updated": "2026-12-03T07:05:01.262Z"
     },
     {
       "id": "G23-67",
