@@ -2343,6 +2343,13 @@
           "hours": 4,
           "note": "CAD & Part Selection",
           "member": "m2"
+        },
+        {
+          "id": "wmx85tnxellzg",
+          "date": "2026-12-02",
+          "hours": 4,
+          "note": "CAD & Part Selection",
+          "member": "m2"
         }
       ],
       "comments": [],
@@ -2496,10 +2503,15 @@
           "at": "2026-12-03T23:02:11.448Z",
           "by": "m2",
           "text": "Deleted a 4h time entry"
+        },
+        {
+          "at": "2026-12-03T23:02:18.722Z",
+          "by": "m2",
+          "text": "Logged 4h"
         }
       ],
       "created": "2026-10-19T00:29:18.599Z",
-      "updated": "2026-12-03T23:02:11.448Z"
+      "updated": "2026-12-03T23:02:18.722Z"
     },
     {
       "id": "G23-41",
