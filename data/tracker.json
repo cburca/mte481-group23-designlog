@@ -2357,6 +2357,13 @@
           "hours": 7.5,
           "note": "CAD & Part Selection",
           "member": "m2"
+        },
+        {
+          "id": "wmxbdu6ruowxb",
+          "date": "2026-12-04",
+          "hours": 4,
+          "note": "Bottom Paneling, Bearing Box and Mounting, Coupling sprockets to shafts,",
+          "member": "m2"
         }
       ],
       "comments": [],
@@ -2520,10 +2527,15 @@
           "at": "2026-12-04T02:58:39.596Z",
           "by": "m2",
           "text": "Logged 7.5h"
+        },
+        {
+          "at": "2026-12-06T05:09:58.602Z",
+          "by": "m2",
+          "text": "Logged 4h"
         }
       ],
       "created": "2026-10-19T00:29:18.599Z",
-      "updated": "2026-12-04T02:58:39.596Z"
+      "updated": "2026-12-06T05:09:58.602Z"
     },
     {
       "id": "G23-41",
