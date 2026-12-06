@@ -4367,6 +4367,13 @@
           "hours": 2,
           "note": "hatch and front panneling",
           "member": "m4"
+        },
+        {
+          "id": "wmxc0y7ciwt9b",
+          "date": "2026-12-06",
+          "hours": 1,
+          "note": "hatch update, added hatch door",
+          "member": "m4"
         }
       ],
       "comments": [],
@@ -4460,10 +4467,15 @@
           "at": "2026-12-03T07:05:01.262Z",
           "by": "m4",
           "text": "Logged 2h"
+        },
+        {
+          "at": "2026-12-06T15:56:57.139Z",
+          "by": "m4",
+          "text": "Logged 1h"
         }
       ],
       "created": "2026-11-08T02:26:20.281Z",
-      "updated": "2026-12-03T07:05:01.262Z"
+      "updated": "2026-12-06T15:56:57.139Z"
     },
     {
       "id": "G23-67",
