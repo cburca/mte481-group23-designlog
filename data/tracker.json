@@ -4496,6 +4496,13 @@
           "hours": 1,
           "note": "RealSense",
           "member": "m4"
+        },
+        {
+          "id": "wmxc0xd7565nr",
+          "date": "2026-12-06",
+          "hours": 1,
+          "note": "sensor position update",
+          "member": "m4"
         }
       ],
       "comments": [],
@@ -4554,10 +4561,15 @@
           "at": "2026-11-24T15:47:14.404Z",
           "by": "m4",
           "text": "Changed due date from Nov 30, 2026 to Nov 23, 2026"
+        },
+        {
+          "at": "2026-12-06T15:56:18.065Z",
+          "by": "m4",
+          "text": "Logged 1h"
         }
       ],
       "created": "2026-11-08T02:27:40.200Z",
-      "updated": "2026-11-24T15:47:14.404Z"
+      "updated": "2026-12-06T15:56:18.065Z"
     },
     {
       "id": "G23-68",
