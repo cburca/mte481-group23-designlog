@@ -4979,7 +4979,7 @@
       "description": "",
       "parent": null,
       "discipline": "project",
-      "status": "todo",
+      "status": "inprogress",
       "priority": "medium",
       "reporter": "m4",
       "owner": null,
@@ -4996,10 +4996,15 @@
           "at": "2026-12-06T17:54:36.501Z",
           "by": "m4",
           "text": "Created ticket"
+        },
+        {
+          "at": "2026-12-06T17:54:40.974Z",
+          "by": "m4",
+          "text": "Changed status from To do to In progress"
         }
       ],
       "created": "2026-12-06T17:54:36.501Z",
-      "updated": "2026-12-06T17:54:36.501Z"
+      "updated": "2026-12-06T17:54:40.974Z"
     }
   ]
 }
