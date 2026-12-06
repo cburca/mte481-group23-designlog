@@ -4989,7 +4989,15 @@
       "due": "2026-12-08",
       "estimate": 20,
       "checklist": [],
-      "worklog": [],
+      "worklog": [
+        {
+          "id": "wmxc56g8r6y91",
+          "date": "2026-12-06",
+          "hours": 1,
+          "note": "Formatting and starting intro",
+          "member": "m4"
+        }
+      ],
       "comments": [],
       "history": [
         {
@@ -5001,10 +5009,15 @@
           "at": "2026-12-06T17:54:40.974Z",
           "by": "m4",
           "text": "Changed status from To do to In progress"
+        },
+        {
+          "at": "2026-12-06T17:55:20.379Z",
+          "by": "m4",
+          "text": "Logged 1h"
         }
       ],
       "created": "2026-12-06T17:54:36.501Z",
-      "updated": "2026-12-06T17:54:40.974Z"
+      "updated": "2026-12-06T17:55:20.379Z"
     }
   ]
 }
