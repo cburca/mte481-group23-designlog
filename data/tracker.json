@@ -4,7 +4,7 @@
     "key": "G23",
     "name": "MTE 481 · Group 23"
   },
-  "nextId": 74,
+  "nextId": 75,
   "members": [
     {
       "id": "m1",
@@ -5066,6 +5066,35 @@
       ],
       "created": "2026-12-06T17:54:36.501Z",
       "updated": "2026-12-06T17:55:20.379Z"
+    },
+    {
+      "id": "G23-74",
+      "type": "task",
+      "title": "12/07/26 - Weekly Meeting Minutes",
+      "description": "- Delegating and reviewing the Final Design Report\n- Mech design review\n- Setup formal file release Dec 16th & meeting to order parts\n- Risk assessment discussion",
+      "parent": "G23-18",
+      "discipline": null,
+      "status": "todo",
+      "priority": "medium",
+      "reporter": "m1",
+      "owner": "m1",
+      "approver": null,
+      "accepted": null,
+      "start": null,
+      "due": null,
+      "estimate": null,
+      "checklist": [],
+      "worklog": [],
+      "comments": [],
+      "history": [
+        {
+          "at": "2026-12-07T20:18:14.088Z",
+          "by": "m1",
+          "text": "Created ticket"
+        }
+      ],
+      "created": "2026-12-07T20:18:14.088Z",
+      "updated": "2026-12-07T20:18:14.088Z"
     }
   ]
 }
