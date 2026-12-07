@@ -5045,7 +5045,7 @@
       "type": "task",
       "title": "Final Report",
       "description": "",
-      "parent": null,
+      "parent": "G23-1",
       "discipline": "project",
       "status": "inprogress",
       "priority": "medium",
@@ -5082,10 +5082,15 @@
           "at": "2026-12-06T17:55:20.379Z",
           "by": "m4",
           "text": "Logged 1h"
+        },
+        {
+          "at": "2026-12-07T20:53:27.861Z",
+          "by": "m4",
+          "text": "Changed epic from none to G23-1 MTE 481 course deliverables"
         }
       ],
       "created": "2026-12-06T17:54:36.501Z",
-      "updated": "2026-12-06T17:55:20.379Z"
+      "updated": "2026-12-07T20:53:27.861Z"
     },
     {
       "id": "G23-74",
