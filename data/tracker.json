@@ -4484,7 +4484,7 @@
       "description": "",
       "parent": "G23-2",
       "discipline": null,
-      "status": "inprogress",
+      "status": "review",
       "priority": "medium",
       "reporter": "m4",
       "owner": "m4",
@@ -4578,10 +4578,15 @@
           "at": "2026-12-06T15:56:18.065Z",
           "by": "m4",
           "text": "Logged 1h"
+        },
+        {
+          "at": "2026-12-07T20:50:29.159Z",
+          "by": "m4",
+          "text": "Changed status from In progress to In review"
         }
       ],
       "created": "2026-11-08T02:27:40.200Z",
-      "updated": "2026-12-06T15:56:18.065Z"
+      "updated": "2026-12-07T20:50:29.159Z"
     },
     {
       "id": "G23-68",
