@@ -4712,6 +4712,13 @@
           "hours": 2,
           "note": "Meeting Minutes",
           "member": "m2"
+        },
+        {
+          "id": "wmxdoudbcoyvb",
+          "date": "2026-11-16",
+          "hours": 2,
+          "note": "",
+          "member": "m3"
         }
       ],
       "comments": [],
@@ -4775,10 +4782,15 @@
           "at": "2026-11-24T01:36:31.392Z",
           "by": "m4",
           "text": "Changed owner from none to Chris Burca"
+        },
+        {
+          "at": "2026-12-07T19:53:35.208Z",
+          "by": "m3",
+          "text": "Logged 2h"
         }
       ],
       "created": "2026-11-16T20:02:51.729Z",
-      "updated": "2026-11-24T01:36:31.392Z"
+      "updated": "2026-12-07T19:53:35.208Z"
     },
     {
       "id": "G23-70",
