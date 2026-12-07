@@ -5084,17 +5084,30 @@
       "due": null,
       "estimate": null,
       "checklist": [],
-      "worklog": [],
+      "worklog": [
+        {
+          "id": "wmxdpq9ujuqnn",
+          "date": "2026-12-07",
+          "hours": 2,
+          "note": "Meeting minutes",
+          "member": "m1"
+        }
+      ],
       "comments": [],
       "history": [
         {
           "at": "2026-12-07T20:18:14.088Z",
           "by": "m1",
           "text": "Created ticket"
+        },
+        {
+          "at": "2026-12-07T20:18:23.707Z",
+          "by": "m1",
+          "text": "Logged 2h"
         }
       ],
       "created": "2026-12-07T20:18:14.088Z",
-      "updated": "2026-12-07T20:18:14.088Z"
+      "updated": "2026-12-07T20:18:23.707Z"
     }
   ]
 }
