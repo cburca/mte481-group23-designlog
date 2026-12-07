@@ -5091,6 +5091,13 @@
           "hours": 2,
           "note": "Meeting minutes",
           "member": "m1"
+        },
+        {
+          "id": "wmxdqsquptn5w",
+          "date": "2026-12-07",
+          "hours": 2,
+          "note": "Meeting Minutes",
+          "member": "m4"
         }
       ],
       "comments": [],
@@ -5109,10 +5116,15 @@
           "at": "2026-12-07T20:18:26.622Z",
           "by": "m1",
           "text": "Changed status from To do to In progress"
+        },
+        {
+          "at": "2026-12-07T20:48:18.674Z",
+          "by": "m4",
+          "text": "Logged 2h"
         }
       ],
       "created": "2026-12-07T20:18:14.088Z",
-      "updated": "2026-12-07T20:18:26.622Z"
+      "updated": "2026-12-07T20:48:18.674Z"
     }
   ]
 }
