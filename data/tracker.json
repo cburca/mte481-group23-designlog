@@ -4905,7 +4905,7 @@
       "type": "task",
       "title": "FDP",
       "description": "Create Presentation",
-      "parent": null,
+      "parent": "G23-1",
       "discipline": "project",
       "status": "done",
       "priority": "medium",
@@ -4954,10 +4954,15 @@
           "at": "2026-11-30T23:53:21.115Z",
           "by": "m4",
           "text": "Logged 1h"
+        },
+        {
+          "at": "2026-12-07T20:53:04.176Z",
+          "by": "m4",
+          "text": "Changed epic from none to G23-1 MTE 481 course deliverables"
         }
       ],
       "created": "2026-11-30T14:09:55.721Z",
-      "updated": "2026-11-30T23:53:21.115Z"
+      "updated": "2026-12-07T20:53:04.176Z"
     },
     {
       "id": "G23-72",
