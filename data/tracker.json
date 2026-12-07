@@ -5074,7 +5074,7 @@
       "description": "- Delegating and reviewing the Final Design Report\n- Mech design review\n- Setup formal file release Dec 16th & meeting to order parts\n- Risk assessment discussion",
       "parent": "G23-18",
       "discipline": null,
-      "status": "todo",
+      "status": "inprogress",
       "priority": "medium",
       "reporter": "m1",
       "owner": "m1",
@@ -5104,10 +5104,15 @@
           "at": "2026-12-07T20:18:23.707Z",
           "by": "m1",
           "text": "Logged 2h"
+        },
+        {
+          "at": "2026-12-07T20:18:26.622Z",
+          "by": "m1",
+          "text": "Changed status from To do to In progress"
         }
       ],
       "created": "2026-12-07T20:18:14.088Z",
-      "updated": "2026-12-07T20:18:23.707Z"
+      "updated": "2026-12-07T20:18:26.622Z"
     }
   ]
 }
