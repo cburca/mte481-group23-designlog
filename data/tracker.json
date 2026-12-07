@@ -4964,7 +4964,7 @@
       "accepted": null,
       "start": "2026-11-30",
       "due": "2026-11-30",
-      "estimate": 2,
+      "estimate": 8,
       "checklist": [],
       "worklog": [
         {
@@ -5015,10 +5015,15 @@
           "at": "2026-12-07T19:55:53.006Z",
           "by": "m3",
           "text": "Logged 2h"
+        },
+        {
+          "at": "2026-12-07T20:48:25.728Z",
+          "by": "m4",
+          "text": "Changed estimate from 2h to 8h"
         }
       ],
       "created": "2026-11-30T19:43:44.976Z",
-      "updated": "2026-12-07T19:55:53.006Z"
+      "updated": "2026-12-07T20:48:25.728Z"
     },
     {
       "id": "G23-73",
