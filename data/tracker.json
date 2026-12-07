@@ -4830,6 +4830,13 @@
           "hours": 2,
           "note": "Meeting minutes",
           "member": "m1"
+        },
+        {
+          "id": "wmxdovpd0l7w0",
+          "date": "2026-11-23",
+          "hours": 2,
+          "note": "",
+          "member": "m3"
         }
       ],
       "comments": [],
@@ -4873,10 +4880,15 @@
           "at": "2026-11-24T22:04:37.737Z",
           "by": "m1",
           "text": "Changed title from 11/23/26 Meeting Minutes to 11/23/26 - Meeting Minutes"
+        },
+        {
+          "at": "2026-12-07T19:54:37.476Z",
+          "by": "m3",
+          "text": "Logged 2h"
         }
       ],
       "created": "2026-11-24T01:38:44.810Z",
-      "updated": "2026-11-24T22:04:37.737Z"
+      "updated": "2026-12-07T19:54:37.476Z"
     },
     {
       "id": "G23-71",
