@@ -5064,6 +5064,13 @@
           "hours": 1,
           "note": "Formatting and starting intro",
           "member": "m4"
+        },
+        {
+          "id": "wmxe0ho3o8twh",
+          "date": "2026-12-07",
+          "hours": 25,
+          "note": "Added Chris to CAD",
+          "member": "m2"
         }
       ],
       "comments": [],
@@ -5087,10 +5094,15 @@
           "at": "2026-12-07T20:53:27.861Z",
           "by": "m4",
           "text": "Changed epic from none to G23-1 MTE 481 course deliverables"
+        },
+        {
+          "at": "2026-12-08T01:19:38.052Z",
+          "by": "m2",
+          "text": "Logged 25h"
         }
       ],
       "created": "2026-12-06T17:54:36.501Z",
-      "updated": "2026-12-07T20:53:27.861Z"
+      "updated": "2026-12-08T01:19:38.052Z"
     },
     {
       "id": "G23-74",
