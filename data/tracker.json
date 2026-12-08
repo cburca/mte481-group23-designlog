@@ -5230,7 +5230,7 @@
     {
       "id": "G23-76",
       "type": "task",
-      "title": "Machining",
+      "title": "Machining & 3D Printing",
       "description": "Cut metal parts to size and add all necessary features (holes, etc.)",
       "parent": "G23-75",
       "discipline": null,
@@ -5251,10 +5251,15 @@
           "at": "2026-12-08T04:12:03.305Z",
           "by": "m2",
           "text": "Created ticket"
+        },
+        {
+          "at": "2026-12-08T04:13:40.039Z",
+          "by": "m4",
+          "text": "Changed title from Machining to Machining & 3D Printing"
         }
       ],
       "created": "2026-12-08T04:12:03.305Z",
-      "updated": "2026-12-08T04:12:03.305Z"
+      "updated": "2026-12-08T04:13:40.039Z"
     }
   ]
 }
