@@ -5064,13 +5064,6 @@
           "hours": 1,
           "note": "Formatting and starting intro",
           "member": "m4"
-        },
-        {
-          "id": "wmxe0j9qx7xu6",
-          "date": "2026-12-07",
-          "hours": 2e+155,
-          "note": "Added Chris to CAD",
-          "member": "m2"
         }
       ],
       "comments": [],
@@ -5119,10 +5112,15 @@
           "at": "2026-12-08T01:20:52.761Z",
           "by": "m2",
           "text": "Logged 2e+155h"
+        },
+        {
+          "at": "2026-12-08T01:21:10.726Z",
+          "by": "m2",
+          "text": "Deleted a 2e+155h time entry"
         }
       ],
       "created": "2026-12-06T17:54:36.501Z",
-      "updated": "2026-12-08T01:20:52.761Z"
+      "updated": "2026-12-08T01:21:10.726Z"
     },
     {
       "id": "G23-74",
