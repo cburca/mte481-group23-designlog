@@ -4,7 +4,7 @@
     "key": "G23",
     "name": "MTE 481 · Group 23"
   },
-  "nextId": 78,
+  "nextId": 79,
   "members": [
     {
       "id": "m1",
@@ -5294,6 +5294,35 @@
       ],
       "created": "2026-12-08T04:14:50.591Z",
       "updated": "2026-12-08T04:14:50.591Z"
+    },
+    {
+      "id": "G23-78",
+      "type": "task",
+      "title": "Cutting Framing",
+      "description": "Cutting Angles into Extrusions",
+      "parent": null,
+      "discipline": "mechanical",
+      "status": "todo",
+      "priority": "medium",
+      "reporter": "m2",
+      "owner": null,
+      "approver": null,
+      "accepted": null,
+      "start": "2027-01-23",
+      "due": "2027-01-24",
+      "estimate": null,
+      "checklist": [],
+      "worklog": [],
+      "comments": [],
+      "history": [
+        {
+          "at": "2026-12-08T04:18:25.038Z",
+          "by": "m2",
+          "text": "Created ticket"
+        }
+      ],
+      "created": "2026-12-08T04:18:25.038Z",
+      "updated": "2026-12-08T04:18:25.038Z"
     }
   ]
 }
