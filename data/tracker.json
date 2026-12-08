@@ -5325,7 +5325,7 @@
       "accepted": null,
       "start": "2027-01-11",
       "due": "2027-01-18",
-      "estimate": 4,
+      "estimate": 8,
       "checklist": [],
       "worklog": [],
       "comments": [],
@@ -5364,10 +5364,15 @@
           "at": "2026-12-08T04:33:51.835Z",
           "by": "m2",
           "text": "Changed due date from Jan 15, 2027 to Jan 18, 2027"
+        },
+        {
+          "at": "2026-12-08T04:42:57.080Z",
+          "by": "m2",
+          "text": "Changed estimate from 4h to 8h"
         }
       ],
       "created": "2026-12-08T04:18:25.038Z",
-      "updated": "2026-12-08T04:33:51.835Z"
+      "updated": "2026-12-08T04:42:57.080Z"
     },
     {
       "id": "G23-79",
