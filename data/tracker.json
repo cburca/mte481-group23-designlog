@@ -5310,7 +5310,7 @@
       "accepted": null,
       "start": "2027-01-23",
       "due": "2027-01-24",
-      "estimate": null,
+      "estimate": 12,
       "checklist": [],
       "worklog": [],
       "comments": [],
@@ -5324,10 +5324,15 @@
           "at": "2026-12-08T04:18:34.435Z",
           "by": "m2",
           "text": "Changed epic from none to G23-75 Manufacturing"
+        },
+        {
+          "at": "2026-12-08T04:33:05.872Z",
+          "by": "m2",
+          "text": "Changed estimate from none to 12h"
         }
       ],
       "created": "2026-12-08T04:18:25.038Z",
-      "updated": "2026-12-08T04:18:34.435Z"
+      "updated": "2026-12-08T04:33:05.872Z"
     },
     {
       "id": "G23-79",
