@@ -5309,7 +5309,7 @@
       "approver": null,
       "accepted": null,
       "start": "2027-01-11",
-      "due": "2027-01-24",
+      "due": "2027-01-15",
       "estimate": 4,
       "checklist": [],
       "worklog": [],
@@ -5339,10 +5339,15 @@
           "at": "2026-12-08T04:33:21.437Z",
           "by": "m2",
           "text": "Changed start date from Jan 23, 2027 to Jan 11, 2027"
+        },
+        {
+          "at": "2026-12-08T04:33:27.486Z",
+          "by": "m2",
+          "text": "Changed due date from Jan 24, 2027 to Jan 15, 2027"
         }
       ],
       "created": "2026-12-08T04:18:25.038Z",
-      "updated": "2026-12-08T04:33:21.437Z"
+      "updated": "2026-12-08T04:33:27.486Z"
     },
     {
       "id": "G23-79",
