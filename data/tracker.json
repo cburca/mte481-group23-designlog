@@ -5367,7 +5367,7 @@
       "owner": null,
       "approver": null,
       "accepted": null,
-      "start": "2027-01-18",
+      "start": "2027-01-15",
       "due": "2027-01-30",
       "estimate": 40,
       "checklist": [],
@@ -5383,10 +5383,15 @@
           "at": "2026-12-08T04:34:32.223Z",
           "by": "m2",
           "text": "Changed start date from Jan 25, 2027 to Jan 18, 2027"
+        },
+        {
+          "at": "2026-12-08T04:36:09.242Z",
+          "by": "m2",
+          "text": "Changed start date from Jan 18, 2027 to Jan 15, 2027"
         }
       ],
       "created": "2026-12-08T04:21:23.552Z",
-      "updated": "2026-12-08T04:34:32.223Z"
+      "updated": "2026-12-08T04:36:09.242Z"
     },
     {
       "id": "G23-80",
