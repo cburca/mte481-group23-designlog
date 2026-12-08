@@ -5392,7 +5392,7 @@
       "type": "task",
       "title": "Paneling Assembly and Waterproofing",
       "description": "Assembly all panels, waterproof entrances",
-      "parent": null,
+      "parent": "G23-75",
       "discipline": "mechanical",
       "status": "todo",
       "priority": "medium",
@@ -5411,10 +5411,15 @@
           "at": "2026-12-08T04:26:34.968Z",
           "by": "m2",
           "text": "Created ticket"
+        },
+        {
+          "at": "2026-12-08T04:26:57.418Z",
+          "by": "m2",
+          "text": "Changed epic from none to G23-75 Manufacturing"
         }
       ],
       "created": "2026-12-08T04:26:34.968Z",
-      "updated": "2026-12-08T04:26:34.968Z"
+      "updated": "2026-12-08T04:26:57.418Z"
     }
   ]
 }
