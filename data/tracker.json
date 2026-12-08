@@ -5421,7 +5421,7 @@
       "owner": null,
       "approver": null,
       "accepted": null,
-      "start": "2027-01-31",
+      "start": "2027-01-27",
       "due": "2027-02-02",
       "estimate": 24,
       "checklist": [],
@@ -5432,10 +5432,15 @@
           "at": "2026-12-08T04:24:54.706Z",
           "by": "m2",
           "text": "Created ticket"
+        },
+        {
+          "at": "2026-12-08T04:38:05.091Z",
+          "by": "m2",
+          "text": "Changed start date from Jan 31, 2027 to Jan 27, 2027"
         }
       ],
       "created": "2026-12-08T04:24:54.706Z",
-      "updated": "2026-12-08T04:24:54.706Z"
+      "updated": "2026-12-08T04:38:05.091Z"
     },
     {
       "id": "G23-81",
