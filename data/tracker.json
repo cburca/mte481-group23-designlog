@@ -5300,7 +5300,7 @@
       "type": "task",
       "title": "Cutting Framing",
       "description": "Cutting Angles into Extrusions",
-      "parent": null,
+      "parent": "G23-75",
       "discipline": "mechanical",
       "status": "todo",
       "priority": "medium",
@@ -5319,10 +5319,15 @@
           "at": "2026-12-08T04:18:25.038Z",
           "by": "m2",
           "text": "Created ticket"
+        },
+        {
+          "at": "2026-12-08T04:18:34.435Z",
+          "by": "m2",
+          "text": "Changed epic from none to G23-75 Manufacturing"
         }
       ],
       "created": "2026-12-08T04:18:25.038Z",
-      "updated": "2026-12-08T04:18:25.038Z"
+      "updated": "2026-12-08T04:18:34.435Z"
     }
   ]
 }
