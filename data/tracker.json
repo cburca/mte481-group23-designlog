@@ -5231,7 +5231,7 @@
       "id": "G23-76",
       "type": "task",
       "title": "Machining & 3D Printing",
-      "description": "Cut metal parts to size and add all necessary features (holes, etc.)",
+      "description": "- Cut metal parts to size and add all necessary features (holes, etc.)\n- 3D Print all printable items",
       "parent": "G23-75",
       "discipline": null,
       "status": "todo",
@@ -5256,10 +5256,15 @@
           "at": "2026-12-08T04:13:40.039Z",
           "by": "m4",
           "text": "Changed title from Machining to Machining & 3D Printing"
+        },
+        {
+          "at": "2026-12-08T04:13:57.015Z",
+          "by": "m4",
+          "text": "Edited the description"
         }
       ],
       "created": "2026-12-08T04:12:03.305Z",
-      "updated": "2026-12-08T04:13:40.039Z"
+      "updated": "2026-12-08T04:13:57.015Z"
     }
   ]
 }
