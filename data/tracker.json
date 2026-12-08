@@ -4,7 +4,7 @@
     "key": "G23",
     "name": "MTE 481 · Group 23"
   },
-  "nextId": 77,
+  "nextId": 78,
   "members": [
     {
       "id": "m1",
@@ -5265,6 +5265,35 @@
       ],
       "created": "2026-12-08T04:12:03.305Z",
       "updated": "2026-12-08T04:13:57.015Z"
+    },
+    {
+      "id": "G23-77",
+      "type": "task",
+      "title": "Welding",
+      "description": "Welding",
+      "parent": "G23-75",
+      "discipline": null,
+      "status": "todo",
+      "priority": "medium",
+      "reporter": "m2",
+      "owner": null,
+      "approver": null,
+      "accepted": null,
+      "start": "2027-01-19",
+      "due": "2027-01-22",
+      "estimate": 16,
+      "checklist": [],
+      "worklog": [],
+      "comments": [],
+      "history": [
+        {
+          "at": "2026-12-08T04:14:50.591Z",
+          "by": "m2",
+          "text": "Created ticket"
+        }
+      ],
+      "created": "2026-12-08T04:14:50.591Z",
+      "updated": "2026-12-08T04:14:50.591Z"
     }
   ]
 }
