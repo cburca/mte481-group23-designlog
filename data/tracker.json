@@ -5438,7 +5438,7 @@
       "accepted": null,
       "start": "2027-01-28",
       "due": "2027-02-02",
-      "estimate": 24,
+      "estimate": 48,
       "checklist": [],
       "worklog": [],
       "comments": [],
@@ -5457,10 +5457,15 @@
           "at": "2026-12-08T04:38:19.228Z",
           "by": "m2",
           "text": "Changed start date from Jan 27, 2027 to Jan 28, 2027"
+        },
+        {
+          "at": "2026-12-08T04:42:16.178Z",
+          "by": "m2",
+          "text": "Changed estimate from 24h to 48h"
         }
       ],
       "created": "2026-12-08T04:24:54.706Z",
-      "updated": "2026-12-08T04:38:19.228Z"
+      "updated": "2026-12-08T04:42:16.178Z"
     },
     {
       "id": "G23-81",
