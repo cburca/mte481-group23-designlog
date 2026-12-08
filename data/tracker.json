@@ -5310,7 +5310,7 @@
       "accepted": null,
       "start": "2027-01-23",
       "due": "2027-01-24",
-      "estimate": 12,
+      "estimate": 4,
       "checklist": [],
       "worklog": [],
       "comments": [],
@@ -5329,10 +5329,15 @@
           "at": "2026-12-08T04:33:05.872Z",
           "by": "m2",
           "text": "Changed estimate from none to 12h"
+        },
+        {
+          "at": "2026-12-08T04:33:13.707Z",
+          "by": "m2",
+          "text": "Changed estimate from 12h to 4h"
         }
       ],
       "created": "2026-12-08T04:18:25.038Z",
-      "updated": "2026-12-08T04:33:05.872Z"
+      "updated": "2026-12-08T04:33:13.707Z"
     },
     {
       "id": "G23-79",
