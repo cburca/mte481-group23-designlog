@@ -4,7 +4,7 @@
     "key": "G23",
     "name": "MTE 481 · Group 23"
   },
-  "nextId": 81,
+  "nextId": 82,
   "members": [
     {
       "id": "m1",
@@ -5386,6 +5386,35 @@
       ],
       "created": "2026-12-08T04:24:54.706Z",
       "updated": "2026-12-08T04:24:54.706Z"
+    },
+    {
+      "id": "G23-81",
+      "type": "task",
+      "title": "Paneling Assembly and Waterproofing",
+      "description": "Assembly all panels, waterproof entrances",
+      "parent": null,
+      "discipline": "mechanical",
+      "status": "todo",
+      "priority": "medium",
+      "reporter": "m2",
+      "owner": null,
+      "approver": null,
+      "accepted": null,
+      "start": "2027-02-02",
+      "due": "2027-02-05",
+      "estimate": 24,
+      "checklist": [],
+      "worklog": [],
+      "comments": [],
+      "history": [
+        {
+          "at": "2026-12-08T04:26:34.968Z",
+          "by": "m2",
+          "text": "Created ticket"
+        }
+      ],
+      "created": "2026-12-08T04:26:34.968Z",
+      "updated": "2026-12-08T04:26:34.968Z"
     }
   ]
 }
