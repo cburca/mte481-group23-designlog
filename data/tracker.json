@@ -4,7 +4,7 @@
     "key": "G23",
     "name": "MTE 481 · Group 23"
   },
-  "nextId": 80,
+  "nextId": 81,
   "members": [
     {
       "id": "m1",
@@ -5357,6 +5357,35 @@
       ],
       "created": "2026-12-08T04:21:23.552Z",
       "updated": "2026-12-08T04:21:23.552Z"
+    },
+    {
+      "id": "G23-80",
+      "type": "task",
+      "title": "Cutting Paneling",
+      "description": "Measuring to cut around features, cutting",
+      "parent": "G23-75",
+      "discipline": null,
+      "status": "todo",
+      "priority": "medium",
+      "reporter": "m2",
+      "owner": null,
+      "approver": null,
+      "accepted": null,
+      "start": "2027-01-31",
+      "due": "2027-02-02",
+      "estimate": 24,
+      "checklist": [],
+      "worklog": [],
+      "comments": [],
+      "history": [
+        {
+          "at": "2026-12-08T04:24:54.706Z",
+          "by": "m2",
+          "text": "Created ticket"
+        }
+      ],
+      "created": "2026-12-08T04:24:54.706Z",
+      "updated": "2026-12-08T04:24:54.706Z"
     }
   ]
 }
