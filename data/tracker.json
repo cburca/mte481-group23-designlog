@@ -5071,13 +5071,6 @@
           "hours": 2,
           "note": "Detailed Drawings",
           "member": "m4"
-        },
-        {
-          "id": "wmxfeqd2or2nz",
-          "date": "2026-12-08",
-          "hours": 4,
-          "note": "Chassis and Powertrain Sections",
-          "member": "m4"
         }
       ],
       "comments": [],
@@ -5141,10 +5134,15 @@
           "at": "2026-12-09T00:46:04.464Z",
           "by": "m4",
           "text": "Logged 4h"
+        },
+        {
+          "at": "2026-12-09T00:46:08.709Z",
+          "by": "m4",
+          "text": "Deleted a 4h time entry"
         }
       ],
       "created": "2026-12-06T17:54:36.501Z",
-      "updated": "2026-12-09T00:46:04.464Z"
+      "updated": "2026-12-09T00:46:08.709Z"
     },
     {
       "id": "G23-74",
