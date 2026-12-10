@@ -5047,7 +5047,7 @@
       "description": "",
       "parent": "G23-1",
       "discipline": "project",
-      "status": "inprogress",
+      "status": "done",
       "priority": "medium",
       "reporter": "m4",
       "owner": null,
@@ -5151,10 +5151,15 @@
           "at": "2026-12-09T00:46:16.844Z",
           "by": "m4",
           "text": "Logged 4h"
+        },
+        {
+          "at": "2026-12-10T20:52:55.785Z",
+          "by": "m2",
+          "text": "Changed status from In progress to Done"
         }
       ],
       "created": "2026-12-06T17:54:36.501Z",
-      "updated": "2026-12-09T00:46:16.844Z"
+      "updated": "2026-12-10T20:52:55.785Z"
     },
     {
       "id": "G23-74",
