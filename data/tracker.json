@@ -5085,6 +5085,13 @@
           "hours": 2,
           "note": "Salt Dispenser Detailed Design",
           "member": "m2"
+        },
+        {
+          "id": "wmxi1cbfus3p5",
+          "date": "2026-12-08",
+          "hours": 5,
+          "note": "Salt Dispenser Detailed Design, BOM, Salt Dispenser Testing Plan",
+          "member": "m2"
         }
       ],
       "comments": [],
@@ -5168,10 +5175,15 @@
           "at": "2026-12-10T20:53:27.135Z",
           "by": "m2",
           "text": "Logged 2h"
+        },
+        {
+          "at": "2026-12-10T20:54:32.682Z",
+          "by": "m2",
+          "text": "Logged 5h"
         }
       ],
       "created": "2026-12-06T17:54:36.501Z",
-      "updated": "2026-12-10T20:53:27.135Z"
+      "updated": "2026-12-10T20:54:32.682Z"
     },
     {
       "id": "G23-74",
