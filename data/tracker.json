@@ -5589,7 +5589,7 @@
       "status": "inprogress",
       "priority": "medium",
       "reporter": "m4",
-      "owner": null,
+      "owner": "m4",
       "approver": null,
       "accepted": null,
       "start": "2026-12-08",
@@ -5608,10 +5608,15 @@
           "at": "2026-12-12T20:33:46.913Z",
           "by": "m4",
           "text": "Changed status from To do to In progress"
+        },
+        {
+          "at": "2026-12-12T20:33:51.136Z",
+          "by": "m4",
+          "text": "Changed owner from none to Geffrey Chu"
         }
       ],
       "created": "2026-12-12T20:33:42.241Z",
-      "updated": "2026-12-12T20:33:46.913Z"
+      "updated": "2026-12-12T20:33:51.136Z"
     }
   ]
 }
