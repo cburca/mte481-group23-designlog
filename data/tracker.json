@@ -4489,7 +4489,7 @@
       "description": "",
       "parent": "G23-2",
       "discipline": null,
-      "status": "review",
+      "status": "done",
       "priority": "medium",
       "reporter": "m4",
       "owner": "m4",
@@ -4588,10 +4588,15 @@
           "at": "2026-12-07T20:50:29.159Z",
           "by": "m4",
           "text": "Changed status from In progress to In review"
+        },
+        {
+          "at": "2026-12-12T20:32:24.592Z",
+          "by": "m4",
+          "text": "Changed status from In review to Done"
         }
       ],
       "created": "2026-11-08T02:27:40.200Z",
-      "updated": "2026-12-07T20:50:29.159Z"
+      "updated": "2026-12-12T20:32:24.592Z"
     },
     {
       "id": "G23-68",
