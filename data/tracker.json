@@ -5596,7 +5596,15 @@
       "due": "2027-01-31",
       "estimate": 20,
       "checklist": [],
-      "worklog": [],
+      "worklog": [
+        {
+          "id": "wmxkwg6ikmeca",
+          "date": "2026-12-12",
+          "hours": 2,
+          "note": "Powertrain redesign and clean up",
+          "member": "m4"
+        }
+      ],
       "comments": [],
       "history": [
         {
@@ -5613,10 +5621,15 @@
           "at": "2026-12-12T20:33:51.136Z",
           "by": "m4",
           "text": "Changed owner from none to Geffrey Chu"
+        },
+        {
+          "at": "2026-12-12T21:00:53.373Z",
+          "by": "m4",
+          "text": "Logged 2h"
         }
       ],
       "created": "2026-12-12T20:33:42.241Z",
-      "updated": "2026-12-12T20:33:51.136Z"
+      "updated": "2026-12-12T21:00:53.373Z"
     }
   ]
 }
