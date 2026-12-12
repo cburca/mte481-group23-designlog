@@ -5586,7 +5586,7 @@
       "description": "",
       "parent": "G23-2",
       "discipline": null,
-      "status": "todo",
+      "status": "inprogress",
       "priority": "medium",
       "reporter": "m4",
       "owner": null,
@@ -5603,10 +5603,15 @@
           "at": "2026-12-12T20:33:42.241Z",
           "by": "m4",
           "text": "Created ticket"
+        },
+        {
+          "at": "2026-12-12T20:33:46.913Z",
+          "by": "m4",
+          "text": "Changed status from To do to In progress"
         }
       ],
       "created": "2026-12-12T20:33:42.241Z",
-      "updated": "2026-12-12T20:33:42.241Z"
+      "updated": "2026-12-12T20:33:46.913Z"
     }
   ]
 }
