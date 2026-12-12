@@ -4,7 +4,7 @@
     "key": "G23",
     "name": "MTE 481 · Group 23"
   },
-  "nextId": 82,
+  "nextId": 83,
   "members": [
     {
       "id": "m1",
@@ -5578,6 +5578,35 @@
       ],
       "created": "2026-12-08T04:26:34.968Z",
       "updated": "2026-12-08T04:26:57.418Z"
+    },
+    {
+      "id": "G23-82",
+      "type": "task",
+      "title": "CAD Revisions",
+      "description": "",
+      "parent": "G23-2",
+      "discipline": null,
+      "status": "todo",
+      "priority": "medium",
+      "reporter": "m4",
+      "owner": null,
+      "approver": null,
+      "accepted": null,
+      "start": "2026-12-08",
+      "due": "2027-01-31",
+      "estimate": 20,
+      "checklist": [],
+      "worklog": [],
+      "comments": [],
+      "history": [
+        {
+          "at": "2026-12-12T20:33:42.241Z",
+          "by": "m4",
+          "text": "Created ticket"
+        }
+      ],
+      "created": "2026-12-12T20:33:42.241Z",
+      "updated": "2026-12-12T20:33:42.241Z"
     }
   ]
 }
