@@ -2296,6 +2296,11 @@
           "id": "cmxmuft103rwm",
           "text": "Final T-Nuts",
           "done": false
+        },
+        {
+          "id": "cmxmugicb5jan",
+          "text": "Screws & Any Other Fasteners",
+          "done": false
         }
       ],
       "worklog": [
@@ -2601,10 +2606,15 @@
           "at": "2026-12-14T05:40:09.012Z",
           "by": "m2",
           "text": "Added checklist item “Final T-Nuts”"
+        },
+        {
+          "at": "2026-12-14T05:40:41.819Z",
+          "by": "m2",
+          "text": "Added checklist item “Screws & Any Other Fasteners”"
         }
       ],
       "created": "2026-10-19T00:29:18.599Z",
-      "updated": "2026-12-14T05:40:09.012Z"
+      "updated": "2026-12-14T05:40:41.819Z"
     },
     {
       "id": "G23-41",
