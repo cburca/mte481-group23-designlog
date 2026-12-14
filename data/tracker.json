@@ -2286,7 +2286,13 @@
       "start": "2026-11-20",
       "due": "2026-11-28",
       "estimate": 60,
-      "checklist": [],
+      "checklist": [
+        {
+          "id": "cmxmuffjb25c4",
+          "text": "Hall Effect Sensor and Magnet in CAD",
+          "done": false
+        }
+      ],
       "worklog": [
         {
           "id": "wmwrwr0a63ftr",
@@ -2580,10 +2586,15 @@
           "at": "2026-12-14T05:39:10.972Z",
           "by": "m2",
           "text": "Logged 2h"
+        },
+        {
+          "at": "2026-12-14T05:39:51.527Z",
+          "by": "m2",
+          "text": "Added checklist item “Hall Effect Sensor and Magnet in CAD”"
         }
       ],
       "created": "2026-10-19T00:29:18.599Z",
-      "updated": "2026-12-14T05:39:10.972Z"
+      "updated": "2026-12-14T05:39:51.527Z"
     },
     {
       "id": "G23-41",
