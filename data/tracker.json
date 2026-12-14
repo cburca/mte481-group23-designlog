@@ -2409,13 +2409,6 @@
           "member": "m2"
         },
         {
-          "id": "wmxlbkkq4q64a",
-          "date": "2026-12-12",
-          "hours": 2,
-          "note": "Reaching out to potential sponsors",
-          "member": "m2"
-        },
-        {
           "id": "wmxlbm5ytezcy",
           "date": "2026-12-12",
           "hours": 3,
@@ -2651,10 +2644,15 @@
           "at": "2026-12-14T05:43:36.892Z",
           "by": "m2",
           "text": "Added checklist item “Review Design for Potential Galvanic Corrosion”"
+        },
+        {
+          "at": "2026-12-14T17:29:42.312Z",
+          "by": "m2",
+          "text": "Deleted a 2h time entry"
         }
       ],
       "created": "2026-10-19T00:29:18.599Z",
-      "updated": "2026-12-14T05:43:36.892Z"
+      "updated": "2026-12-14T17:29:42.312Z"
     },
     {
       "id": "G23-41",
