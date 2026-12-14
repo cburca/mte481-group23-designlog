@@ -2291,6 +2291,11 @@
           "id": "cmxmuffjb25c4",
           "text": "Hall Effect Sensor and Magnet in CAD",
           "done": false
+        },
+        {
+          "id": "cmxmuft103rwm",
+          "text": "Final T-Nuts",
+          "done": false
         }
       ],
       "worklog": [
@@ -2591,10 +2596,15 @@
           "at": "2026-12-14T05:39:51.527Z",
           "by": "m2",
           "text": "Added checklist item “Hall Effect Sensor and Magnet in CAD”"
+        },
+        {
+          "at": "2026-12-14T05:40:09.012Z",
+          "by": "m2",
+          "text": "Added checklist item “Final T-Nuts”"
         }
       ],
       "created": "2026-10-19T00:29:18.599Z",
-      "updated": "2026-12-14T05:39:51.527Z"
+      "updated": "2026-12-14T05:40:09.012Z"
     },
     {
       "id": "G23-41",
