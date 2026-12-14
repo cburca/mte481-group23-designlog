@@ -2311,6 +2311,11 @@
           "id": "cmxmuhfpao7tv",
           "text": "Stock Materials in BOM (a few still remaining)",
           "done": false
+        },
+        {
+          "id": "cmxmui3td2bmg",
+          "text": "Part Drawings",
+          "done": false
         }
       ],
       "worklog": [
@@ -2631,10 +2636,15 @@
           "at": "2026-12-14T05:41:25.054Z",
           "by": "m2",
           "text": "Added checklist item “Stock Materials in BOM (a few still remaining)”"
+        },
+        {
+          "at": "2026-12-14T05:41:56.305Z",
+          "by": "m2",
+          "text": "Added checklist item “Part Drawings”"
         }
       ],
       "created": "2026-10-19T00:29:18.599Z",
-      "updated": "2026-12-14T05:41:25.054Z"
+      "updated": "2026-12-14T05:41:56.305Z"
     },
     {
       "id": "G23-41",
