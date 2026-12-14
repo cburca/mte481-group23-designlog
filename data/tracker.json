@@ -2306,6 +2306,11 @@
           "id": "cmxmugqi0j43h",
           "text": "Fix Paneling in BOM",
           "done": false
+        },
+        {
+          "id": "cmxmuhfpao7tv",
+          "text": "Stock Materials in BOM (a few still remaining)",
+          "done": false
         }
       ],
       "worklog": [
@@ -2621,10 +2626,15 @@
           "at": "2026-12-14T05:40:52.392Z",
           "by": "m2",
           "text": "Added checklist item “Fix Paneling in BOM”"
+        },
+        {
+          "at": "2026-12-14T05:41:25.054Z",
+          "by": "m2",
+          "text": "Added checklist item “Stock Materials in BOM (a few still remaining)”"
         }
       ],
       "created": "2026-10-19T00:29:18.599Z",
-      "updated": "2026-12-14T05:40:52.392Z"
+      "updated": "2026-12-14T05:41:25.054Z"
     },
     {
       "id": "G23-41",
