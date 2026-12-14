@@ -2316,6 +2316,11 @@
           "id": "cmxmui3td2bmg",
           "text": "Part Drawings",
           "done": false
+        },
+        {
+          "id": "cmxmuk9fgsni9",
+          "text": "Review Design for Potential Galvanic Corrosion",
+          "done": false
         }
       ],
       "worklog": [
@@ -2641,10 +2646,15 @@
           "at": "2026-12-14T05:41:56.305Z",
           "by": "m2",
           "text": "Added checklist item “Part Drawings”"
+        },
+        {
+          "at": "2026-12-14T05:43:36.892Z",
+          "by": "m2",
+          "text": "Added checklist item “Review Design for Potential Galvanic Corrosion”"
         }
       ],
       "created": "2026-10-19T00:29:18.599Z",
-      "updated": "2026-12-14T05:41:56.305Z"
+      "updated": "2026-12-14T05:43:36.892Z"
     },
     {
       "id": "G23-41",
