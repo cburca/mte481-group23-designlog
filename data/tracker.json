@@ -5715,6 +5715,13 @@
           "hours": 2.5,
           "note": "design review",
           "member": "m4"
+        },
+        {
+          "id": "wmxp9lyz5cojj",
+          "date": "2026-12-15",
+          "hours": 0.5,
+          "note": "Powertrain redesign and clean up",
+          "member": "m4"
         }
       ],
       "comments": [],
@@ -5753,10 +5760,15 @@
           "at": "2026-12-15T18:29:44.951Z",
           "by": "m4",
           "text": "Logged 2.5h"
+        },
+        {
+          "at": "2026-12-15T22:20:23.249Z",
+          "by": "m4",
+          "text": "Logged 0.5h"
         }
       ],
       "created": "2026-12-12T20:33:42.241Z",
-      "updated": "2026-12-15T18:29:44.951Z"
+      "updated": "2026-12-15T22:20:23.249Z"
     }
   ]
 }
