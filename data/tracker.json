@@ -5818,7 +5818,7 @@
       "id": "G23-83",
       "type": "task",
       "title": "12/17/26 - Meeting Minutes (Design Review)",
-      "description": "OUR ALL-HANDS MEETING FOR ELECTRICAL AND MECHANICAL DESIGN REVIEW\n\nELECTRICAL Actions/Notes:\n\n\nMECHANICAL Actions/Notes:\n- Geffrey & Ryan to create a full mechanical BOM for fabricated parts/assemblies, along with quotes & prices.\n",
+      "description": "OUR ALL-HANDS MEETING FOR ELECTRICAL AND MECHANICAL DESIGN REVIEW\n\nELECTRICAL Actions/Notes:\n- \n\nMECHANICAL Actions/Notes:\n- Geffrey & Ryan to create a full mechanical BOM for fabricated parts/assemblies, along with quotes & prices.\n",
       "parent": "G23-18",
       "discipline": null,
       "status": "inprogress",
@@ -5848,10 +5848,15 @@
           "at": "2026-12-17T16:19:14.678Z",
           "by": "m1",
           "text": "Changed status from To do to In progress"
+        },
+        {
+          "at": "2026-12-17T16:21:07.785Z",
+          "by": "m1",
+          "text": "Edited the description"
         }
       ],
       "created": "2026-12-17T16:18:35.605Z",
-      "updated": "2026-12-17T16:19:14.678Z"
+      "updated": "2026-12-17T16:21:07.785Z"
     }
   ]
 }
