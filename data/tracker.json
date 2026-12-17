@@ -5821,7 +5821,7 @@
       "description": "OUR ALL-HANDS MEETING FOR ELECTRICAL AND MECHANICAL DESIGN REVIEW\n\nELECTRICAL Actions/Notes:\n\n\nMECHANICAL Actions/Notes:\n- Geffrey & Ryan to create a full mechanical BOM for fabricated parts/assemblies, along with quotes & prices.\n",
       "parent": "G23-18",
       "discipline": null,
-      "status": "todo",
+      "status": "inprogress",
       "priority": "high",
       "reporter": "m1",
       "owner": "m1",
@@ -5843,10 +5843,15 @@
           "at": "2026-12-17T16:19:13.305Z",
           "by": "m1",
           "text": "Edited the description"
+        },
+        {
+          "at": "2026-12-17T16:19:14.678Z",
+          "by": "m1",
+          "text": "Changed status from To do to In progress"
         }
       ],
       "created": "2026-12-17T16:18:35.605Z",
-      "updated": "2026-12-17T16:19:13.305Z"
+      "updated": "2026-12-17T16:19:14.678Z"
     }
   ]
 }
