@@ -5835,6 +5835,11 @@
           "id": "cmxrvv3jjnd0s",
           "text": "E-Stop in CAD",
           "done": false
+        },
+        {
+          "id": "cmxrvv9qletg5",
+          "text": "Strobe Lights in CAD",
+          "done": false
         }
       ],
       "worklog": [],
@@ -5894,10 +5899,15 @@
           "at": "2026-12-17T18:18:52.975Z",
           "by": "m2",
           "text": "Added checklist item “E-Stop in CAD”"
+        },
+        {
+          "at": "2026-12-17T18:19:01.005Z",
+          "by": "m2",
+          "text": "Added checklist item “Strobe Lights in CAD”"
         }
       ],
       "created": "2026-12-17T16:18:35.605Z",
-      "updated": "2026-12-17T18:18:52.975Z"
+      "updated": "2026-12-17T18:19:01.005Z"
     }
   ]
 }
