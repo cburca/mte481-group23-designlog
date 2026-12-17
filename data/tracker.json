@@ -3489,7 +3489,7 @@
       "approver": null,
       "accepted": null,
       "start": "2026-10-26",
-      "due": "2026-12-31",
+      "due": "2027-01-22",
       "estimate": null,
       "checklist": [],
       "worklog": [
@@ -3532,10 +3532,15 @@
           "at": "2026-10-31T15:38:49.774Z",
           "by": "m1",
           "text": "Changed status from To do to In progress"
+        },
+        {
+          "at": "2026-12-17T18:30:01.455Z",
+          "by": "m1",
+          "text": "Changed due date from Dec 31, 2026 to Jan 22, 2027"
         }
       ],
       "created": "2026-10-19T01:00:59.015Z",
-      "updated": "2026-10-31T15:38:49.774Z"
+      "updated": "2026-12-17T18:30:01.455Z"
     },
     {
       "id": "G23-52",
