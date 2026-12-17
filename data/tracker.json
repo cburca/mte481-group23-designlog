@@ -5845,6 +5845,11 @@
           "id": "cmxrvvy9v4op5",
           "text": "Isolate Battery in CAD to run wires to front",
           "done": false
+        },
+        {
+          "id": "cmxrvwev0lv8k",
+          "text": "Mount Ultrasonic to Door Panel",
+          "done": false
         }
       ],
       "worklog": [],
@@ -5914,10 +5919,15 @@
           "at": "2026-12-17T18:19:32.803Z",
           "by": "m2",
           "text": "Added checklist item “Isolate Battery in CAD to run wires to front”"
+        },
+        {
+          "at": "2026-12-17T18:19:54.300Z",
+          "by": "m2",
+          "text": "Added checklist item “Mount Ultrasonic to Door Panel”"
         }
       ],
       "created": "2026-12-17T16:18:35.605Z",
-      "updated": "2026-12-17T18:19:32.803Z"
+      "updated": "2026-12-17T18:19:54.300Z"
     }
   ]
 }
