@@ -5860,6 +5860,11 @@
           "id": "cmxrvxizkpj6g",
           "text": "Full Hardware BOM on Shared Sheet",
           "done": false
+        },
+        {
+          "id": "cmxrvypyqtxxm",
+          "text": "BOM for Fabricated Parts",
+          "done": false
         }
       ],
       "worklog": [],
@@ -5949,10 +5954,15 @@
           "at": "2026-12-17T18:21:20.023Z",
           "by": "m1",
           "text": "Edited the description"
+        },
+        {
+          "at": "2026-12-17T18:21:42.002Z",
+          "by": "m2",
+          "text": "Added checklist item “BOM for Fabricated Parts”"
         }
       ],
       "created": "2026-12-17T16:18:35.605Z",
-      "updated": "2026-12-17T18:21:20.023Z"
+      "updated": "2026-12-17T18:21:42.002Z"
     }
   ]
 }
