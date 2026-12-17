@@ -5729,13 +5729,6 @@
           "hours": 2,
           "note": "Detailed Drawings",
           "member": "m4"
-        },
-        {
-          "id": "wmxr58aogzn8c",
-          "date": "2026-12-17",
-          "hours": 1,
-          "note": "Bill of Materials update and part sourcing",
-          "member": "m4"
         }
       ],
       "comments": [],
@@ -5799,10 +5792,15 @@
           "at": "2026-12-17T05:53:19.120Z",
           "by": "m4",
           "text": "Logged 1h"
+        },
+        {
+          "at": "2026-12-17T05:53:33.594Z",
+          "by": "m4",
+          "text": "Deleted a 1h time entry"
         }
       ],
       "created": "2026-12-12T20:33:42.241Z",
-      "updated": "2026-12-17T05:53:19.120Z"
+      "updated": "2026-12-17T05:53:33.594Z"
     }
   ]
 }
