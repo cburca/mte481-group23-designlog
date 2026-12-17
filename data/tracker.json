@@ -5850,6 +5850,11 @@
           "id": "cmxrvwev0lv8k",
           "text": "Mount Ultrasonic to Door Panel",
           "done": false
+        },
+        {
+          "id": "cmxrvx2e8s8km",
+          "text": "Mech Drawings to Protocase",
+          "done": false
         }
       ],
       "worklog": [],
@@ -5924,10 +5929,15 @@
           "at": "2026-12-17T18:19:54.300Z",
           "by": "m2",
           "text": "Added checklist item “Mount Ultrasonic to Door Panel”"
+        },
+        {
+          "at": "2026-12-17T18:20:24.800Z",
+          "by": "m2",
+          "text": "Added checklist item “Mech Drawings to Protocase”"
         }
       ],
       "created": "2026-12-17T16:18:35.605Z",
-      "updated": "2026-12-17T18:19:54.300Z"
+      "updated": "2026-12-17T18:20:24.800Z"
     }
   ]
 }
