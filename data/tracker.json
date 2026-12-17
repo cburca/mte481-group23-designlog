@@ -5687,7 +5687,7 @@
     {
       "id": "G23-82",
       "type": "task",
-      "title": "CAD Mi",
+      "title": "CAD Miscellaneous",
       "description": "",
       "parent": "G23-2",
       "discipline": null,
@@ -5782,10 +5782,15 @@
           "at": "2026-12-17T05:52:50.757Z",
           "by": "m4",
           "text": "Changed title from CAD Revisions to CAD Mi"
+        },
+        {
+          "at": "2026-12-17T05:53:00.955Z",
+          "by": "m4",
+          "text": "Changed title from CAD Mi to CAD Miscellaneous"
         }
       ],
       "created": "2026-12-12T20:33:42.241Z",
-      "updated": "2026-12-17T05:52:50.757Z"
+      "updated": "2026-12-17T05:53:00.955Z"
     }
   ]
 }
