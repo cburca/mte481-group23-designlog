@@ -5851,7 +5851,7 @@
       "accepted": null,
       "start": "2026-12-17",
       "due": "2026-12-17",
-      "estimate": 3,
+      "estimate": 12,
       "checklist": [
         {
           "id": "cmxrvv3jjnd0s",
@@ -6024,10 +6024,15 @@
           "at": "2026-12-17T19:20:14.173Z",
           "by": "m4",
           "text": "Logged 3h"
+        },
+        {
+          "at": "2026-12-17T19:20:18.528Z",
+          "by": "m4",
+          "text": "Changed estimate from 3h to 12h"
         }
       ],
       "created": "2026-12-17T16:18:35.605Z",
-      "updated": "2026-12-17T19:20:14.173Z"
+      "updated": "2026-12-17T19:20:18.528Z"
     }
   ]
 }
