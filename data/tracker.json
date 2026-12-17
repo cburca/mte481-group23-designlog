@@ -5687,7 +5687,7 @@
     {
       "id": "G23-82",
       "type": "task",
-      "title": "CAD Revisions",
+      "title": "CAD Mi",
       "description": "",
       "parent": "G23-2",
       "discipline": null,
@@ -5777,10 +5777,15 @@
           "at": "2026-12-17T05:52:20.951Z",
           "by": "m4",
           "text": "Logged 2h"
+        },
+        {
+          "at": "2026-12-17T05:52:50.757Z",
+          "by": "m4",
+          "text": "Changed title from CAD Revisions to CAD Mi"
         }
       ],
       "created": "2026-12-12T20:33:42.241Z",
-      "updated": "2026-12-17T05:52:20.951Z"
+      "updated": "2026-12-17T05:52:50.757Z"
     }
   ]
 }
