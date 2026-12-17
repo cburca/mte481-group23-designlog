@@ -5830,7 +5830,13 @@
       "start": "2026-12-17",
       "due": "2026-12-17",
       "estimate": 3,
-      "checklist": [],
+      "checklist": [
+        {
+          "id": "cmxrvv3jjnd0s",
+          "text": "E-Stop in CAD",
+          "done": false
+        }
+      ],
       "worklog": [],
       "comments": [],
       "history": [
@@ -5883,10 +5889,15 @@
           "at": "2026-12-17T17:33:58.507Z",
           "by": "m1",
           "text": "Edited the description"
+        },
+        {
+          "at": "2026-12-17T18:18:52.975Z",
+          "by": "m2",
+          "text": "Added checklist item “E-Stop in CAD”"
         }
       ],
       "created": "2026-12-17T16:18:35.605Z",
-      "updated": "2026-12-17T17:33:58.507Z"
+      "updated": "2026-12-17T18:18:52.975Z"
     }
   ]
 }
