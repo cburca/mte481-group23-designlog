@@ -5840,6 +5840,11 @@
           "id": "cmxrvv9qletg5",
           "text": "Strobe Lights in CAD",
           "done": false
+        },
+        {
+          "id": "cmxrvvy9v4op5",
+          "text": "Isolate Battery in CAD to run wires to front",
+          "done": false
         }
       ],
       "worklog": [],
@@ -5904,10 +5909,15 @@
           "at": "2026-12-17T18:19:01.005Z",
           "by": "m2",
           "text": "Added checklist item “Strobe Lights in CAD”"
+        },
+        {
+          "at": "2026-12-17T18:19:32.803Z",
+          "by": "m2",
+          "text": "Added checklist item “Isolate Battery in CAD to run wires to front”"
         }
       ],
       "created": "2026-12-17T16:18:35.605Z",
-      "updated": "2026-12-17T18:19:01.005Z"
+      "updated": "2026-12-17T18:19:32.803Z"
     }
   ]
 }
