@@ -5722,6 +5722,13 @@
           "hours": 0.5,
           "note": "Powertrain redesign and clean up",
           "member": "m4"
+        },
+        {
+          "id": "wmxr571snyhmu",
+          "date": "2026-12-16",
+          "hours": 2,
+          "note": "Detailed Drawings",
+          "member": "m4"
         }
       ],
       "comments": [],
@@ -5765,10 +5772,15 @@
           "at": "2026-12-15T22:20:23.249Z",
           "by": "m4",
           "text": "Logged 0.5h"
+        },
+        {
+          "at": "2026-12-17T05:52:20.951Z",
+          "by": "m4",
+          "text": "Logged 2h"
         }
       ],
       "created": "2026-12-12T20:33:42.241Z",
-      "updated": "2026-12-15T22:20:23.249Z"
+      "updated": "2026-12-17T05:52:20.951Z"
     }
   ]
 }
