@@ -5899,7 +5899,15 @@
           "done": false
         }
       ],
-      "worklog": [],
+      "worklog": [
+        {
+          "id": "wmxry1zz1q6ky",
+          "date": "2026-12-17",
+          "hours": 3,
+          "note": "Meeting Minutes",
+          "member": "m4"
+        }
+      ],
       "comments": [],
       "history": [
         {
@@ -6011,10 +6019,15 @@
           "at": "2026-12-17T19:06:19.420Z",
           "by": "m1",
           "text": "Edited the description"
+        },
+        {
+          "at": "2026-12-17T19:20:14.173Z",
+          "by": "m4",
+          "text": "Logged 3h"
         }
       ],
       "created": "2026-12-17T16:18:35.605Z",
-      "updated": "2026-12-17T19:06:19.420Z"
+      "updated": "2026-12-17T19:20:14.173Z"
     }
   ]
 }
