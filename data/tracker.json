@@ -5765,6 +5765,13 @@
           "hours": 1,
           "note": "hatch cleanups and bulb seals",
           "member": "m4"
+        },
+        {
+          "id": "wmxtkkcuac4an",
+          "date": "2026-12-18",
+          "hours": 3,
+          "note": "bearing re-calculations, powertrain update, technical drawings update",
+          "member": "m4"
         }
       ],
       "comments": [],
@@ -5853,10 +5860,15 @@
           "at": "2026-12-18T22:37:51.028Z",
           "by": "m4",
           "text": "Deleted a 2.5h time entry"
+        },
+        {
+          "at": "2026-12-18T22:38:08.386Z",
+          "by": "m4",
+          "text": "Logged 3h"
         }
       ],
       "created": "2026-12-12T20:33:42.241Z",
-      "updated": "2026-12-18T22:37:51.028Z"
+      "updated": "2026-12-18T22:38:08.386Z"
     },
     {
       "id": "G23-83",
