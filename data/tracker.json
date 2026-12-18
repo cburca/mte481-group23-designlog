@@ -5908,7 +5908,14 @@
           "member": "m4"
         }
       ],
-      "comments": [],
+      "comments": [
+        {
+          "id": "kmxsaqjyu8l7i",
+          "at": "2026-12-18T01:15:15.222Z",
+          "body": "panelling confirmed for outdoor conditions\nexsisting bearings can handle robot loads",
+          "author": "m4"
+        }
+      ],
       "history": [
         {
           "at": "2026-12-17T16:18:35.605Z",
@@ -6029,10 +6036,15 @@
           "at": "2026-12-17T19:20:18.528Z",
           "by": "m4",
           "text": "Changed estimate from 3h to 12h"
+        },
+        {
+          "at": "2026-12-18T01:15:15.223Z",
+          "by": "m4",
+          "text": "Commented"
         }
       ],
       "created": "2026-12-17T16:18:35.605Z",
-      "updated": "2026-12-17T19:20:18.528Z"
+      "updated": "2026-12-18T01:15:15.223Z"
     }
   ]
 }
