@@ -2435,6 +2435,13 @@
           "hours": 2,
           "note": "CAD Cleanup, Designed Bearing Box",
           "member": "m2"
+        },
+        {
+          "id": "wmxujc40alb5t",
+          "date": "2026-12-18",
+          "hours": 2,
+          "note": "Bearing Box Drawings for Protocase",
+          "member": "m2"
         }
       ],
       "comments": [],
@@ -2673,10 +2680,15 @@
           "at": "2026-12-19T14:50:39.182Z",
           "by": "m2",
           "text": "Logged 2h"
+        },
+        {
+          "at": "2026-12-19T14:51:30.250Z",
+          "by": "m2",
+          "text": "Logged 2h"
         }
       ],
       "created": "2026-10-19T00:29:18.599Z",
-      "updated": "2026-12-19T14:50:39.182Z"
+      "updated": "2026-12-19T14:51:30.250Z"
     },
     {
       "id": "G23-41",
