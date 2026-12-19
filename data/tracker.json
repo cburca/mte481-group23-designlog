@@ -5940,6 +5940,13 @@
           "hours": 3,
           "note": "Meeting Minutes",
           "member": "m4"
+        },
+        {
+          "id": "wmxuj6y5bqllw",
+          "date": "2026-12-19",
+          "hours": 3,
+          "note": "Meeting Minutes",
+          "member": "m2"
         }
       ],
       "comments": [
@@ -6080,10 +6087,15 @@
           "at": "2026-12-19T14:47:01.371Z",
           "by": "m2",
           "text": "Changed status from In progress to Done"
+        },
+        {
+          "at": "2026-12-19T14:47:29.375Z",
+          "by": "m2",
+          "text": "Logged 3h"
         }
       ],
       "created": "2026-12-17T16:18:35.605Z",
-      "updated": "2026-12-19T14:47:01.371Z"
+      "updated": "2026-12-19T14:47:29.375Z"
     }
   ]
 }
