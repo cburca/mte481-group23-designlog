@@ -2421,6 +2421,13 @@
           "hours": 2,
           "note": "Ultrasonic Sensor Mount, Panel to Separate Hopper",
           "member": "m2"
+        },
+        {
+          "id": "wmxuja6psnijh",
+          "date": "2026-12-16",
+          "hours": 2,
+          "note": "Detailed BOM",
+          "member": "m2"
         }
       ],
       "comments": [],
@@ -2649,10 +2656,15 @@
           "at": "2026-12-14T17:29:42.312Z",
           "by": "m2",
           "text": "Deleted a 2h time entry"
+        },
+        {
+          "at": "2026-12-19T14:50:00.448Z",
+          "by": "m2",
+          "text": "Logged 2h"
         }
       ],
       "created": "2026-10-19T00:29:18.599Z",
-      "updated": "2026-12-14T17:29:42.312Z"
+      "updated": "2026-12-19T14:50:00.448Z"
     },
     {
       "id": "G23-41",
