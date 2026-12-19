@@ -5772,6 +5772,13 @@
           "hours": 3,
           "note": "bearing re-calculations, powertrain update, technical drawings update",
           "member": "m4"
+        },
+        {
+          "id": "wmxuj98j2obvf",
+          "date": "2026-12-15",
+          "hours": 25,
+          "note": "Design Review",
+          "member": "m2"
         }
       ],
       "comments": [],
@@ -5865,10 +5872,15 @@
           "at": "2026-12-18T22:38:08.386Z",
           "by": "m4",
           "text": "Logged 3h"
+        },
+        {
+          "at": "2026-12-19T14:49:16.142Z",
+          "by": "m2",
+          "text": "Logged 25h"
         }
       ],
       "created": "2026-12-12T20:33:42.241Z",
-      "updated": "2026-12-18T22:38:08.386Z"
+      "updated": "2026-12-19T14:49:16.142Z"
     },
     {
       "id": "G23-83",
