@@ -5877,7 +5877,7 @@
       "description": "OUR ALL-HANDS MEETING FOR ELECTRICAL AND MECHANICAL DESIGN REVIEW\n\nELECTRICAL Actions/Notes:\n- Need Final Electrical Cost ASAP\n- Have final BOM in the spreadsheet\n- THIS IS BLOCKING MECHANICAL\n- Get rid of charging port\n\nMECHANICAL Actions/Notes:\n- Geffrey & Ryan to create a full mechanical BOM for fabricated parts/assemblies, along with quotes & prices.\n- Geffrey to evaluate keeping original bearing+hub ASY on the wheels, or use the planned custom hub adapter (although keeping the designed ones takes into account realistic robot loads, Geffrey to look into the existing ones and if they can withstand the loads).\n- Geffrey to do interference analysis and fix on the hatch, make sure it can open and close okay, have weather sealing, and some sore of lip seal.\n- Geffrey to confirm if panelling is suitable for outside conditions\n- Get waterproofing and fasteners.\n\nSomeone to email/talk to Richard asking about salt dispensing motor.",
       "parent": "G23-18",
       "discipline": null,
-      "status": "inprogress",
+      "status": "done",
       "priority": "high",
       "reporter": "m1",
       "owner": "m1",
@@ -6075,10 +6075,15 @@
           "at": "2026-12-18T01:15:15.223Z",
           "by": "m4",
           "text": "Commented"
+        },
+        {
+          "at": "2026-12-19T14:47:01.371Z",
+          "by": "m2",
+          "text": "Changed status from In progress to Done"
         }
       ],
       "created": "2026-12-17T16:18:35.605Z",
-      "updated": "2026-12-18T01:15:15.223Z"
+      "updated": "2026-12-19T14:47:01.371Z"
     }
   ]
 }
